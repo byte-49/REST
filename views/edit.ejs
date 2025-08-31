@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Post</title>
+</head>
+<body>
+  <h1>Edit Post</h1>
+  <form method="POST" action="/posts/<%= post.id %>?_method=PATCH">
+    <label>Username:</label>
+    <input type="text" name="username" value="<%= post.username %>" readonly><br><br>
+    
+    <label>Content:</label><br>
+
+    
+    <form method="POST" action="/posts/<%= post.id %>?_method=PATCH">
+ <textarea rows="10" cols="35" name="content"><%= post.content %></textarea><br><br>
+    <button type="submit">Update Post</button>
+  </form>
+</body>
+</html>
